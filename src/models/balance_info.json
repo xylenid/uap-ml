@@ -1,0 +1,14 @@
+{
+  "original_total": 2814,
+  "original_distribution": {
+    "positive": 1923,
+    "negative": 641,
+    "neutral": 250
+  },
+  "balanced_total": 4998,
+  "balanced_distribution": {
+    "neutral": 1666,
+    "negative": 1666,
+    "positive": 1666
+  }
+}

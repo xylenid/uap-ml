@@ -1,0 +1,8 @@
+{
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "max_len_lstm": 120
+}

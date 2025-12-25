@@ -1,0 +1,4 @@
+Model,Accuracy,F1_macro,Catatan
+BiLSTM (Non-Pretrained),0.914,0.913028855316635,"Cepat & ringan di CPU, tapi bisa kalah dari Transformer."
+DistilBERT Multilingual (Pretrained-1),0.87,0.8693740777753919,"Bagus untuk teks campuran ID/EN, lebih cepat dari BERT besar."
+IndoBERT Base P2 (Pretrained-2),0.916,0.9153780770582163,Cenderung unggul jika dominan Bahasa Indonesia.

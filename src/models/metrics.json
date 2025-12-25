@@ -1,0 +1,113 @@
+{
+  "bilstm": {
+    "name": "BiLSTM (Non-pretrained)",
+    "accuracy": 0.9501738122827347,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8992805755395683,
+        "recall": 0.946969696969697,
+        "f1-score": 0.922509225092251,
+        "support": 132.0
+      },
+      "neutral": {
+        "precision": 0.746268656716418,
+        "recall": 0.8771929824561403,
+        "f1-score": 0.8064516129032258,
+        "support": 57.0
+      },
+      "positive": {
+        "precision": 0.9817351598173516,
+        "recall": 0.956973293768546,
+        "f1-score": 0.9691960931630353,
+        "support": 674.0
+      },
+      "accuracy": 0.9501738122827347,
+      "macro avg": {
+        "precision": 0.8757614640244459,
+        "recall": 0.9270453243981277,
+        "f1-score": 0.899385643719504,
+        "support": 863.0
+      },
+      "weighted avg": {
+        "precision": 0.9535710858875478,
+        "recall": 0.9501738122827347,
+        "f1-score": 0.9513060561292548,
+        "support": 863.0
+      }
+    }
+  },
+  "distilbert": {
+    "name": "DistilBERT Multilingual",
+    "accuracy": 0.929316338354577,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8931297709923665,
+        "recall": 0.8863636363636364,
+        "f1-score": 0.8897338403041825,
+        "support": 132.0
+      },
+      "neutral": {
+        "precision": 0.6153846153846154,
+        "recall": 0.8421052631578947,
+        "f1-score": 0.7111111111111111,
+        "support": 57.0
+      },
+      "positive": {
+        "precision": 0.9740061162079511,
+        "recall": 0.9451038575667656,
+        "f1-score": 0.9593373493975904,
+        "support": 674.0
+      },
+      "accuracy": 0.929316338354577,
+      "macro avg": {
+        "precision": 0.8275068341949776,
+        "recall": 0.8911909190294321,
+        "f1-score": 0.8533941002709614,
+        "support": 863.0
+      },
+      "weighted avg": {
+        "precision": 0.9379492180441188,
+        "recall": 0.929316338354577,
+        "f1-score": 0.9322961457096887,
+        "support": 863.0
+      }
+    }
+  },
+  "indobert": {
+    "name": "IndoBERT Base Phase-2",
+    "accuracy": 0.9351100811123986,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8794326241134752,
+        "recall": 0.9393939393939394,
+        "f1-score": 0.9084249084249084,
+        "support": 132.0
+      },
+      "neutral": {
+        "precision": 0.6621621621621622,
+        "recall": 0.8596491228070176,
+        "f1-score": 0.7480916030534351,
+        "support": 57.0
+      },
+      "positive": {
+        "precision": 0.9783950617283951,
+        "recall": 0.9406528189910979,
+        "f1-score": 0.9591527987897126,
+        "support": 674.0
+      },
+      "accuracy": 0.9351100811123986,
+      "macro avg": {
+        "precision": 0.8399966160013442,
+        "recall": 0.9132319603973515,
+        "f1-score": 0.8718897700893521,
+        "support": 863.0
+      },
+      "weighted avg": {
+        "precision": 0.9423715193872079,
+        "recall": 0.9351100811123986,
+        "f1-score": 0.9374534132913094,
+        "support": 863.0
+      }
+    }
+  }
+}

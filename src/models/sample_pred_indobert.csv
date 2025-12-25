@@ -1,0 +1,26 @@
+text,actual,predicted,correct
+sudsh bagus apk nya,positive,positive,True
+gak akurat km ny ngaco,negative,negative,True
+love it,positive,positive,True
+tidak ada info jumlah kalori,negative,negative,True
+ih bodo kali lah cok asw bikin panik aja lah ini apk sudah mau daftar caba au lah aku ni biasanya km tb tb lah jadi km asw asw ku kira melambat lah aku ku tengok lah kolom komentar apknya yang ngaco ternyata lapet lapet,neutral,neutral,True
+gps error mulu,negative,negative,True
+aplikasi cupu masih lebih canggih mi fit,negative,negative,True
+coba dulu nanti ditambah bintangnya,positive,negative,False
+mohon diperbaiki kak aplikasinya dari aku make itu strava berjalan dengan normal trus kalau ngesv hasil lari juga cepet tapi akhir ini kok jadi agak error ya ngesv hasil lari jugak lama kadang malah udh di sv tapi ga ada muncul di aplikasinya,neutral,neutral,True
+lumayan bagus mapsnya benar dan berjalan dengan baik sosmed nya orang berolahraga tingkatkan terus layanannya,positive,positive,True
+sangat membantu,positive,positive,True
+aplikasi eror tolong d perbaiki dulu kalo bagus saya kasih bintang,negative,negative,True
+kok ga bisa login ke akun ya,neutral,neutral,True
+bagus sekarang bisa connect dengan jam huawei,positive,positive,True
+bug aplikasi,negative,negative,True
+masih suka ngaco pace dan jarak tempuh,neutral,neutral,True
+ok banget,positive,positive,True
+susah d gunakan ribeut,negative,negative,True
+cape malah eror,negative,negative,True
+harus update mulu,neutral,neutral,True
+belum coba,negative,negative,True
+lg lari sering mati jdnya tidak tau berapa jarak yg udah dilalui padahal kuotanya banyak dan serinh kurang akurat pengukuran jaraknya,neutral,negative,False
+alhamdulillaah,positive,positive,True
+gowes jauh,negative,negative,True
+amazing app for workout especially running please give us easy usage to synchronize data from amazfit verge lite into strava app,neutral,neutral,True
